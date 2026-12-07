@@ -1,6 +1,6 @@
 ## Cats vs Dog Classification using CNN
 
-LINK DATASET:
+LINK DATASET: https://www.kaggle.com/datasets/princelv84/dogsvscats
 
 Notebook ini mengimplementasikan model **Convolutional Neural Network (CNN)** menggunakan **TensorFlow/Keras** untuk klasifikasi biner gambar kucing (`0`) dan anjing (`1`) dengan memanfaatkan **Data Augmentation** dan **Batch Normalization**[cite: 1].
 
